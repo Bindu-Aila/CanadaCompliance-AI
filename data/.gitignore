@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (optional - remove this line if you want to upload CSV)
+# data/
+
+# Environment
+.env
+venv/

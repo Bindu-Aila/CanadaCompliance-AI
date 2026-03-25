@@ -1,0 +1,1001 @@
+company_id,transactions,risk_score,compliance_status
+1,1727,0.41,Moderate
+2,1209,0.78,High Risk
+3,7881,0.87,High Risk
+4,5397,0.04,Compliant
+5,839,0.44,Moderate
+6,8979,0.91,High Risk
+7,4974,0.73,High Risk
+8,9496,0.78,High Risk
+9,7857,0.78,High Risk
+10,6396,0.3,Compliant
+11,6466,0.87,High Risk
+12,6668,0.81,High Risk
+13,867,0.4,Compliant
+14,6976,0.98,High Risk
+15,7065,0.73,High Risk
+16,2032,0.15,Compliant
+17,3303,0.81,High Risk
+18,2662,0.69,Moderate
+19,2983,0.46,Moderate
+20,8181,0.09,Compliant
+21,8078,0.1,Compliant
+22,1122,0.18,Compliant
+23,4703,0.1,Compliant
+24,1387,0.49,Moderate
+25,1225,0.55,Moderate
+26,1029,0.61,Moderate
+27,3990,0.34,Compliant
+28,436,0.96,High Risk
+29,5355,0.18,Compliant
+30,9190,0.27,Compliant
+31,9758,0.56,Moderate
+32,9077,0.51,Moderate
+33,9182,0.7,Moderate
+34,8219,0.98,High Risk
+35,3416,0.02,Compliant
+36,2366,0.43,Moderate
+37,5069,0.36,Compliant
+38,4825,0.25,Compliant
+39,5510,0.11,Compliant
+40,8232,0.18,Compliant
+41,3013,1.0,High Risk
+42,9178,0.81,High Risk
+43,6110,0.79,High Risk
+44,1735,0.8,High Risk
+45,6078,0.16,Compliant
+46,697,0.56,Moderate
+47,4261,0.2,Compliant
+48,362,0.46,Moderate
+49,297,0.24,Compliant
+50,4848,0.25,Compliant
+51,3676,0.24,Compliant
+52,3330,0.53,Moderate
+53,9019,0.4,Compliant
+54,8105,0.63,Moderate
+55,367,0.98,High Risk
+56,2761,0.4,Compliant
+57,1204,0.06,Compliant
+58,8443,0.59,Moderate
+59,8478,0.85,High Risk
+60,9371,0.68,Moderate
+61,3521,0.0,Compliant
+62,4367,0.62,Moderate
+63,8333,0.88,High Risk
+64,7563,0.13,Compliant
+65,6743,0.66,Moderate
+66,715,0.5,Moderate
+67,4272,0.46,Moderate
+68,3842,0.18,Compliant
+69,7443,0.21,Compliant
+70,6066,0.82,High Risk
+71,1714,0.61,Moderate
+72,8247,0.45,Moderate
+73,2485,0.2,Compliant
+74,1701,0.71,High Risk
+75,377,0.27,Compliant
+76,6442,0.37,Compliant
+77,4413,0.14,Compliant
+78,4035,0.55,Moderate
+79,2896,0.13,Compliant
+80,6823,0.41,Moderate
+81,6900,0.14,Compliant
+82,918,0.47,Moderate
+83,4907,0.61,Moderate
+84,9093,0.81,High Risk
+85,1720,0.81,High Risk
+86,7942,0.39,Compliant
+87,1961,0.64,Moderate
+88,8513,0.94,High Risk
+89,7352,0.76,High Risk
+90,2031,0.85,High Risk
+91,9262,0.03,Compliant
+92,1920,0.02,Compliant
+93,9967,0.07,Compliant
+94,8598,0.67,Moderate
+95,3426,0.2,Compliant
+96,5520,0.91,High Risk
+97,8110,0.2,Compliant
+98,6092,0.07,Compliant
+99,9278,0.86,High Risk
+100,470,0.34,Compliant
+101,9232,0.54,Moderate
+102,2730,0.98,High Risk
+103,2679,0.28,Compliant
+104,8246,0.66,Moderate
+105,7278,0.98,High Risk
+106,3965,0.7,Moderate
+107,7927,0.42,Moderate
+108,3747,0.1,Compliant
+109,5114,0.43,Moderate
+110,8320,0.65,Moderate
+111,9198,0.88,High Risk
+112,7175,0.77,High Risk
+113,3175,0.05,Compliant
+114,5867,0.11,Compliant
+115,4176,0.6,Moderate
+116,6564,0.09,Compliant
+117,9062,0.65,Moderate
+118,2006,0.77,High Risk
+119,5629,0.2,Compliant
+120,1352,0.16,Compliant
+121,8121,0.26,Compliant
+122,8118,0.91,High Risk
+123,8770,0.12,Compliant
+124,8259,0.3,Compliant
+125,3681,0.92,High Risk
+126,6629,0.72,High Risk
+127,4503,0.89,High Risk
+128,1703,0.73,High Risk
+129,5695,0.99,High Risk
+130,539,0.73,High Risk
+131,5749,0.09,Compliant
+132,673,0.9,High Risk
+133,9974,0.35,Compliant
+134,6567,0.72,High Risk
+135,6612,0.45,Moderate
+136,5051,0.92,High Risk
+137,8463,0.01,Compliant
+138,1616,0.64,Moderate
+139,5837,0.48,Moderate
+140,3577,0.21,Compliant
+141,4519,0.58,Moderate
+142,2130,0.84,High Risk
+143,9160,0.51,Moderate
+144,3994,0.54,Moderate
+145,5022,0.57,Moderate
+146,8436,0.37,Compliant
+147,171,0.98,High Risk
+148,9373,0.08,Compliant
+149,1829,0.13,Compliant
+150,9887,0.11,Compliant
+151,1338,0.25,Compliant
+152,7035,0.94,High Risk
+153,991,0.07,Compliant
+154,160,1.0,High Risk
+155,4066,0.98,High Risk
+156,4440,0.32,Compliant
+157,7910,0.83,High Risk
+158,6660,0.26,Compliant
+159,5049,0.82,High Risk
+160,1706,0.13,Compliant
+161,771,0.44,Moderate
+162,9864,0.48,Moderate
+163,8305,0.55,Moderate
+164,9958,0.84,High Risk
+165,4684,0.05,Compliant
+166,3925,0.57,Moderate
+167,711,0.97,High Risk
+168,3914,0.1,Compliant
+169,7269,0.25,Compliant
+170,5843,0.81,High Risk
+171,9673,0.89,High Risk
+172,2244,0.3,Compliant
+173,4301,0.48,Moderate
+174,7331,0.87,High Risk
+175,961,0.82,High Risk
+176,2974,0.04,Compliant
+177,6475,0.75,High Risk
+178,4396,0.58,Moderate
+179,5372,0.88,High Risk
+180,914,0.18,Compliant
+181,6971,0.58,Moderate
+182,6252,0.37,Compliant
+183,7459,0.55,Moderate
+184,5219,0.29,Compliant
+185,7252,0.75,High Risk
+186,3813,0.91,High Risk
+187,5884,0.55,Moderate
+188,8816,0.61,Moderate
+189,1055,0.78,High Risk
+190,3078,0.38,Compliant
+191,8581,0.49,Moderate
+192,7065,0.97,High Risk
+193,6349,0.28,Compliant
+194,4675,0.8,High Risk
+195,4314,0.77,High Risk
+196,5983,0.6,Moderate
+197,8360,0.5,Moderate
+198,7446,0.36,Compliant
+199,6122,0.77,High Risk
+200,9488,0.66,Moderate
+201,9824,0.95,High Risk
+202,4421,0.24,Compliant
+203,8731,0.85,High Risk
+204,587,0.05,Compliant
+205,338,0.3,Compliant
+206,3474,0.05,Compliant
+207,1690,0.5,Moderate
+208,2456,0.41,Moderate
+209,1015,0.98,High Risk
+210,5099,0.85,High Risk
+211,1961,0.52,Moderate
+212,9055,0.08,Compliant
+213,6758,0.71,High Risk
+214,5825,0.93,High Risk
+215,2931,0.82,High Risk
+216,3316,0.71,High Risk
+217,3103,0.99,High Risk
+218,1918,0.31,Compliant
+219,796,0.61,Moderate
+220,8999,0.27,Compliant
+221,3058,0.77,High Risk
+222,2623,0.99,High Risk
+223,3235,0.3,Compliant
+224,2261,0.05,Compliant
+225,665,0.48,Moderate
+226,9261,0.51,Moderate
+227,8368,0.41,Moderate
+228,4249,0.18,Compliant
+229,4753,0.99,High Risk
+230,3331,0.55,Moderate
+231,2103,0.18,Compliant
+232,6567,0.6,Moderate
+233,9742,0.72,High Risk
+234,8218,0.17,Compliant
+235,8093,0.93,High Risk
+236,2785,1.0,High Risk
+237,701,0.16,Compliant
+238,2275,0.66,Moderate
+239,3908,0.72,High Risk
+240,9314,0.33,Compliant
+241,2173,0.61,Moderate
+242,4496,0.66,Moderate
+243,2432,0.31,Compliant
+244,7114,0.4,Compliant
+245,5206,0.97,High Risk
+246,1237,0.82,High Risk
+247,7161,0.79,High Risk
+248,7615,0.82,High Risk
+249,3824,0.01,Compliant
+250,6782,0.25,Compliant
+251,3682,0.82,High Risk
+252,4338,0.48,Moderate
+253,5744,0.53,Moderate
+254,3225,0.41,Moderate
+255,1197,0.8,High Risk
+256,669,0.26,Compliant
+257,7827,0.95,High Risk
+258,8294,0.05,Compliant
+259,9033,0.88,High Risk
+260,1186,0.88,High Risk
+261,3535,0.95,High Risk
+262,9159,0.32,Compliant
+263,3791,0.09,Compliant
+264,9862,0.07,Compliant
+265,7383,0.13,Compliant
+266,8245,0.53,Moderate
+267,9811,0.61,Moderate
+268,186,0.36,Compliant
+269,6983,0.97,High Risk
+270,3005,0.14,Compliant
+271,5801,0.19,Compliant
+272,7809,0.29,Compliant
+273,2247,0.86,High Risk
+274,3446,0.93,High Risk
+275,2579,0.23,Compliant
+276,5956,0.35,Compliant
+277,591,0.83,High Risk
+278,2856,0.86,High Risk
+279,3611,0.9,High Risk
+280,8070,0.92,High Risk
+281,2400,0.43,Moderate
+282,8458,0.75,High Risk
+283,2255,0.84,High Risk
+284,2212,0.32,Compliant
+285,9657,0.34,Compliant
+286,322,0.88,High Risk
+287,8976,0.45,Moderate
+288,8184,0.5,Moderate
+289,6773,0.25,Compliant
+290,6444,0.89,High Risk
+291,3236,0.04,Compliant
+292,6031,0.59,Moderate
+293,8866,0.53,Moderate
+294,3567,0.56,Moderate
+295,4576,0.17,Compliant
+296,7916,0.73,High Risk
+297,980,0.12,Compliant
+298,442,0.11,Compliant
+299,7028,0.63,Moderate
+300,2640,0.19,Compliant
+301,6546,0.33,Compliant
+302,2837,0.41,Moderate
+303,2177,0.95,High Risk
+304,8217,0.09,Compliant
+305,7277,0.92,High Risk
+306,6832,0.68,Moderate
+307,1605,0.59,Moderate
+308,724,0.48,Moderate
+309,3751,0.95,High Risk
+310,5562,0.4,Compliant
+311,6667,0.72,High Risk
+312,1997,0.71,High Risk
+313,7708,0.39,Compliant
+314,3395,0.33,Compliant
+315,6343,0.63,Moderate
+316,3612,0.62,Moderate
+317,5403,0.02,Compliant
+318,3176,0.2,Compliant
+319,6499,0.25,Compliant
+320,5099,0.65,Moderate
+321,7852,0.32,Compliant
+322,2330,0.64,Moderate
+323,4921,0.7,Moderate
+324,1404,0.1,Compliant
+325,2348,0.61,Moderate
+326,4299,0.65,Moderate
+327,9178,0.88,High Risk
+328,7151,0.96,High Risk
+329,9503,0.32,Compliant
+330,9019,0.05,Compliant
+331,7972,0.02,Compliant
+332,9276,0.83,High Risk
+333,3424,0.63,Moderate
+334,4118,0.68,Moderate
+335,7855,0.96,High Risk
+336,1059,0.8,High Risk
+337,5845,0.99,High Risk
+338,6172,0.69,Moderate
+339,2637,0.38,Compliant
+340,632,0.92,High Risk
+341,4898,0.94,High Risk
+342,1009,0.34,Compliant
+343,2481,0.41,Moderate
+344,4153,0.29,Compliant
+345,149,0.65,Moderate
+346,3015,0.01,Compliant
+347,5351,0.68,Moderate
+348,9610,0.21,Compliant
+349,6639,1.0,High Risk
+350,3621,0.19,Compliant
+351,1620,0.97,High Risk
+352,2754,0.33,Compliant
+353,2810,0.57,Moderate
+354,9971,0.61,Moderate
+355,7159,0.8,High Risk
+356,3767,0.13,Compliant
+357,5269,0.44,Moderate
+358,7149,0.84,High Risk
+359,2953,0.11,Compliant
+360,9250,0.05,Compliant
+361,4349,0.48,Moderate
+362,6112,0.72,High Risk
+363,6254,0.82,High Risk
+364,9615,0.29,Compliant
+365,5751,0.11,Compliant
+366,2508,0.78,High Risk
+367,3431,0.92,High Risk
+368,8813,0.1,Compliant
+369,3848,0.1,Compliant
+370,5871,0.87,High Risk
+371,227,0.61,Moderate
+372,4974,0.15,Compliant
+373,6602,0.91,High Risk
+374,2447,0.91,High Risk
+375,1836,0.7,Moderate
+376,7402,0.95,High Risk
+377,3536,0.38,Compliant
+378,7057,0.67,Moderate
+379,1921,0.25,Compliant
+380,9465,0.46,Moderate
+381,7620,0.22,Compliant
+382,5046,0.13,Compliant
+383,1840,0.77,High Risk
+384,9120,0.06,Compliant
+385,5084,0.67,Moderate
+386,7176,0.06,Compliant
+387,7548,0.25,Compliant
+388,9752,0.2,Compliant
+389,5582,0.77,High Risk
+390,613,0.16,Compliant
+391,3096,0.94,High Risk
+392,6742,0.53,Moderate
+393,4200,0.6,Moderate
+394,5752,0.68,Moderate
+395,9502,0.47,Moderate
+396,3892,0.11,Compliant
+397,2613,0.51,Moderate
+398,4331,0.79,High Risk
+399,4906,0.6,Moderate
+400,8828,0.11,Compliant
+401,6632,0.94,High Risk
+402,5893,0.16,Compliant
+403,186,0.89,High Risk
+404,6786,0.09,Compliant
+405,6944,0.11,Compliant
+406,4591,0.22,Compliant
+407,1711,0.4,Compliant
+408,8729,0.87,High Risk
+409,2064,0.26,Compliant
+410,9017,0.36,Compliant
+411,2267,0.75,High Risk
+412,4836,0.34,Compliant
+413,2464,0.98,High Risk
+414,2102,0.7,Moderate
+415,8408,0.05,Compliant
+416,7397,0.46,Moderate
+417,2753,0.1,Compliant
+418,5298,0.98,High Risk
+419,9308,0.56,Moderate
+420,9834,0.26,Compliant
+421,1945,0.4,Compliant
+422,3054,0.07,Compliant
+423,9309,0.45,Moderate
+424,1436,0.71,High Risk
+425,4490,0.95,High Risk
+426,1575,0.25,Compliant
+427,2157,0.33,Compliant
+428,1498,0.5,Moderate
+429,4910,0.98,High Risk
+430,6326,0.85,High Risk
+431,4340,0.86,High Risk
+432,5905,0.59,Moderate
+433,866,0.99,High Risk
+434,3355,0.14,Compliant
+435,8117,0.96,High Risk
+436,2008,0.98,High Risk
+437,8580,0.0,Compliant
+438,9733,0.43,Moderate
+439,2565,0.54,Moderate
+440,4574,0.83,High Risk
+441,290,0.6,Moderate
+442,9923,0.46,Moderate
+443,3465,0.69,Moderate
+444,8006,0.65,Moderate
+445,5188,0.35,Compliant
+446,4321,0.88,High Risk
+447,802,0.51,Moderate
+448,6327,0.43,Moderate
+449,5991,0.74,High Risk
+450,1458,0.77,High Risk
+451,829,0.45,Moderate
+452,4466,0.77,High Risk
+453,2384,0.83,High Risk
+454,1581,0.71,High Risk
+455,5580,0.47,Moderate
+456,322,0.77,High Risk
+457,7813,0.57,Moderate
+458,9368,0.09,Compliant
+459,578,0.87,High Risk
+460,8018,0.99,High Risk
+461,8172,0.11,Compliant
+462,1047,0.81,High Risk
+463,5194,1.0,High Risk
+464,5248,0.75,High Risk
+465,1657,0.43,Moderate
+466,8819,0.54,Moderate
+467,7167,0.83,High Risk
+468,445,0.48,Moderate
+469,9512,0.39,Compliant
+470,2748,0.75,High Risk
+471,7855,0.5,Moderate
+472,622,0.81,High Risk
+473,150,0.58,Moderate
+474,1974,0.04,Compliant
+475,2500,0.69,Moderate
+476,5231,0.04,Compliant
+477,9457,0.22,Compliant
+478,4277,0.63,Moderate
+479,4567,0.43,Moderate
+480,7801,0.93,High Risk
+481,2430,0.35,Compliant
+482,4074,0.75,High Risk
+483,1252,0.51,Moderate
+484,1012,0.15,Compliant
+485,6517,0.52,Moderate
+486,1794,0.75,High Risk
+487,4051,0.68,Moderate
+488,5778,0.31,Compliant
+489,3963,0.46,Moderate
+490,7102,0.23,Compliant
+491,5013,0.46,Moderate
+492,8306,0.27,Compliant
+493,2297,0.93,High Risk
+494,6320,0.34,Compliant
+495,3560,0.39,Compliant
+496,4081,0.13,Compliant
+497,8119,0.96,High Risk
+498,5460,0.93,High Risk
+499,9615,0.72,High Risk
+500,1918,0.36,Compliant
+501,9786,0.48,Moderate
+502,549,0.67,Moderate
+503,4636,0.75,High Risk
+504,6674,0.49,Moderate
+505,8242,0.01,Compliant
+506,3626,0.8,High Risk
+507,1059,0.53,Moderate
+508,5639,0.52,Moderate
+509,9709,0.21,Compliant
+510,2988,0.5,Moderate
+511,7576,0.05,Compliant
+512,3228,0.53,Moderate
+513,6541,0.5,Moderate
+514,4490,0.41,Moderate
+515,2037,0.12,Compliant
+516,5301,0.87,High Risk
+517,8606,0.01,Compliant
+518,7200,0.77,High Risk
+519,1299,0.7,Moderate
+520,8023,0.84,High Risk
+521,1992,0.61,Moderate
+522,7840,0.59,Moderate
+523,5741,0.88,High Risk
+524,9935,0.54,Moderate
+525,4344,0.83,High Risk
+526,5599,0.67,Moderate
+527,6257,0.85,High Risk
+528,5831,0.16,Compliant
+529,9590,0.58,Moderate
+530,8380,0.29,Compliant
+531,904,0.12,Compliant
+532,774,0.65,Moderate
+533,2853,0.3,Compliant
+534,1043,0.04,Compliant
+535,2628,0.25,Compliant
+536,7337,0.75,High Risk
+537,9938,0.54,Moderate
+538,4871,0.1,Compliant
+539,9529,0.78,High Risk
+540,1809,0.0,Compliant
+541,5121,0.11,Compliant
+542,9995,0.54,Moderate
+543,8131,0.04,Compliant
+544,548,0.95,High Risk
+545,3673,0.11,Compliant
+546,3535,0.08,Compliant
+547,2353,0.0,Compliant
+548,3797,0.35,Compliant
+549,8643,0.97,High Risk
+550,5055,0.53,Moderate
+551,9871,0.52,Moderate
+552,5575,0.29,Compliant
+553,2468,0.57,Moderate
+554,9408,0.73,High Risk
+555,1879,0.48,Moderate
+556,7819,0.96,High Risk
+557,2924,0.29,Compliant
+558,1658,0.08,Compliant
+559,2276,0.86,High Risk
+560,2368,0.17,Compliant
+561,1656,0.46,Moderate
+562,4760,0.98,High Risk
+563,6595,0.71,High Risk
+564,4439,0.06,Compliant
+565,3532,0.34,Compliant
+566,8864,0.06,Compliant
+567,4710,0.99,High Risk
+568,5512,0.04,Compliant
+569,6324,0.95,High Risk
+570,2360,0.52,Moderate
+571,7555,0.19,Compliant
+572,3485,0.79,High Risk
+573,8619,0.75,High Risk
+574,2020,0.33,Compliant
+575,7578,0.26,Compliant
+576,2219,0.22,Compliant
+577,2169,0.28,Compliant
+578,2180,0.79,High Risk
+579,4097,0.26,Compliant
+580,5719,0.82,High Risk
+581,5775,0.12,Compliant
+582,8689,0.18,Compliant
+583,7799,0.58,Moderate
+584,2188,0.38,Compliant
+585,967,0.77,High Risk
+586,1604,0.48,Moderate
+587,357,0.08,Compliant
+588,2225,0.69,Moderate
+589,9283,0.71,High Risk
+590,6635,0.79,High Risk
+591,8615,0.46,Moderate
+592,9320,0.7,Moderate
+593,2895,0.54,Moderate
+594,7494,0.52,Moderate
+595,2138,0.98,High Risk
+596,3084,0.85,High Risk
+597,5566,0.73,High Risk
+598,7668,0.5,Moderate
+599,7059,0.78,High Risk
+600,2135,0.49,Moderate
+601,1292,0.47,Moderate
+602,3963,0.15,Compliant
+603,5740,0.46,Moderate
+604,1989,0.59,Moderate
+605,2518,0.8,High Risk
+606,5993,0.6,Moderate
+607,8597,0.39,Compliant
+608,4627,0.5,Moderate
+609,5311,0.17,Compliant
+610,677,0.41,Moderate
+611,1190,0.17,Compliant
+612,3535,0.71,High Risk
+613,6827,0.57,Moderate
+614,8484,0.64,Moderate
+615,6150,0.75,High Risk
+616,4551,0.82,High Risk
+617,8273,0.05,Compliant
+618,4225,0.31,Compliant
+619,3789,0.38,Compliant
+620,6384,0.26,Compliant
+621,7180,0.32,Compliant
+622,2424,0.14,Compliant
+623,4639,0.71,High Risk
+624,2471,0.1,Compliant
+625,948,0.64,Moderate
+626,643,0.62,Moderate
+627,1470,0.22,Compliant
+628,1996,0.81,High Risk
+629,5078,0.88,High Risk
+630,6420,0.1,Compliant
+631,5283,0.98,High Risk
+632,3735,0.78,High Risk
+633,5665,0.0,Compliant
+634,3227,0.91,High Risk
+635,2600,0.03,Compliant
+636,3270,0.82,High Risk
+637,3032,0.23,Compliant
+638,5106,0.37,Compliant
+639,5927,0.43,Moderate
+640,7058,0.2,Compliant
+641,9579,0.89,High Risk
+642,5395,0.71,High Risk
+643,6117,0.87,High Risk
+644,3029,0.63,Moderate
+645,5320,0.39,Compliant
+646,6799,0.85,High Risk
+647,4419,0.31,Compliant
+648,2267,0.68,Moderate
+649,8520,0.5,Moderate
+650,8723,0.14,Compliant
+651,9579,0.36,Compliant
+652,7600,0.28,Compliant
+653,9751,0.44,Moderate
+654,7568,0.18,Compliant
+655,9443,0.61,Moderate
+656,8810,0.8,High Risk
+657,9002,0.2,Compliant
+658,7724,0.4,Compliant
+659,4187,0.64,Moderate
+660,1111,0.4,Compliant
+661,5931,0.83,High Risk
+662,8470,0.68,Moderate
+663,8443,0.07,Compliant
+664,3998,0.14,Compliant
+665,4950,0.79,High Risk
+666,3019,0.4,Compliant
+667,9691,0.69,Moderate
+668,2465,0.94,High Risk
+669,7326,0.27,Compliant
+670,8103,0.71,High Risk
+671,451,0.16,Compliant
+672,1801,0.04,Compliant
+673,8833,0.87,High Risk
+674,6360,0.34,Compliant
+675,9093,0.43,Moderate
+676,3680,0.17,Compliant
+677,2669,0.17,Compliant
+678,7435,0.43,Moderate
+679,8249,0.36,Compliant
+680,1380,0.79,High Risk
+681,5596,0.86,High Risk
+682,1965,0.12,Compliant
+683,3275,0.4,Compliant
+684,3062,0.51,Moderate
+685,3997,0.05,Compliant
+686,9507,0.56,Moderate
+687,278,0.73,High Risk
+688,2809,0.84,High Risk
+689,9360,0.62,Moderate
+690,6991,0.77,High Risk
+691,618,0.3,Compliant
+692,1669,0.4,Compliant
+693,3651,0.66,Moderate
+694,467,0.22,Compliant
+695,9346,0.82,High Risk
+696,119,0.25,Compliant
+697,2045,0.11,Compliant
+698,6772,0.39,Compliant
+699,7272,0.69,Moderate
+700,3731,0.79,High Risk
+701,4462,0.45,Moderate
+702,1587,0.68,Moderate
+703,4742,0.86,High Risk
+704,6767,0.75,High Risk
+705,1059,0.72,High Risk
+706,1729,0.89,High Risk
+707,3362,0.08,Compliant
+708,6026,0.61,Moderate
+709,5210,0.06,Compliant
+710,8624,0.88,High Risk
+711,5853,0.56,Moderate
+712,8145,0.86,High Risk
+713,8495,0.95,High Risk
+714,8887,0.75,High Risk
+715,2039,0.78,High Risk
+716,6697,0.24,Compliant
+717,9119,0.46,Moderate
+718,3142,0.19,Compliant
+719,7035,0.1,Compliant
+720,3237,0.05,Compliant
+721,6684,0.8,High Risk
+722,7610,0.47,Moderate
+723,2631,0.53,Moderate
+724,9242,0.8,High Risk
+725,6354,0.61,Moderate
+726,1817,0.2,Compliant
+727,8778,0.39,Compliant
+728,211,0.57,Moderate
+729,6975,0.67,Moderate
+730,7101,0.01,Compliant
+731,9847,0.94,High Risk
+732,1249,0.04,Compliant
+733,4664,0.56,Moderate
+734,1338,0.86,High Risk
+735,1602,0.33,Compliant
+736,3387,0.62,Moderate
+737,8973,0.26,Compliant
+738,2607,0.75,High Risk
+739,8984,0.25,Compliant
+740,9537,0.07,Compliant
+741,4930,0.55,Moderate
+742,2720,0.21,Compliant
+743,6291,0.88,High Risk
+744,580,0.79,High Risk
+745,6839,0.28,Compliant
+746,4089,0.04,Compliant
+747,5243,0.24,Compliant
+748,3562,0.03,Compliant
+749,8653,0.64,Moderate
+750,5707,0.03,Compliant
+751,7356,0.52,Moderate
+752,5672,0.46,Moderate
+753,7844,0.91,High Risk
+754,3737,0.41,Moderate
+755,2609,0.97,High Risk
+756,7433,0.55,Moderate
+757,5587,0.58,Moderate
+758,9920,0.15,Compliant
+759,7256,0.47,Moderate
+760,5831,0.28,Compliant
+761,4159,0.39,Compliant
+762,9669,0.58,Moderate
+763,7175,0.71,High Risk
+764,6699,0.37,Compliant
+765,9415,0.15,Compliant
+766,1194,0.4,Compliant
+767,9010,0.55,Moderate
+768,9417,0.28,Compliant
+769,8651,0.42,Moderate
+770,2957,0.24,Compliant
+771,6080,0.23,Compliant
+772,5222,0.37,Compliant
+773,5690,0.49,Moderate
+774,7446,0.61,Moderate
+775,8082,0.76,High Risk
+776,1970,0.87,High Risk
+777,862,0.83,High Risk
+778,3629,0.31,Compliant
+779,759,0.28,Compliant
+780,1644,0.37,Compliant
+781,7149,0.9,High Risk
+782,9346,0.83,High Risk
+783,2774,0.44,Moderate
+784,2475,0.26,Compliant
+785,6552,0.92,High Risk
+786,1207,0.72,High Risk
+787,322,0.69,Moderate
+788,5994,0.43,Moderate
+789,7877,0.04,Compliant
+790,7116,0.05,Compliant
+791,5669,0.49,Moderate
+792,1469,0.06,Compliant
+793,4892,0.16,Compliant
+794,7652,0.28,Compliant
+795,2655,0.75,High Risk
+796,6542,0.35,Compliant
+797,5405,0.19,Compliant
+798,7445,0.79,High Risk
+799,5279,0.71,High Risk
+800,2194,0.71,High Risk
+801,4484,0.68,Moderate
+802,290,0.61,Moderate
+803,4399,0.6,Moderate
+804,1124,0.57,Moderate
+805,2242,0.47,Moderate
+806,541,0.91,High Risk
+807,829,0.29,Compliant
+808,4991,0.63,Moderate
+809,3736,0.42,Moderate
+810,8898,0.19,Compliant
+811,8677,0.62,Moderate
+812,8434,0.21,Compliant
+813,8728,0.21,Compliant
+814,636,0.58,Moderate
+815,8413,0.77,High Risk
+816,3623,0.8,High Risk
+817,379,0.23,Compliant
+818,7040,0.74,High Risk
+819,4154,0.21,Compliant
+820,3809,0.06,Compliant
+821,8381,0.92,High Risk
+822,536,0.0,Compliant
+823,9564,0.9,High Risk
+824,6895,0.21,Compliant
+825,4942,0.3,Compliant
+826,6819,0.6,Moderate
+827,2745,0.19,Compliant
+828,3306,0.1,Compliant
+829,581,0.85,High Risk
+830,8691,0.32,Compliant
+831,5109,0.69,Moderate
+832,378,0.46,Moderate
+833,3534,0.87,High Risk
+834,8995,0.68,Moderate
+835,1506,0.54,Moderate
+836,2444,0.69,Moderate
+837,3790,0.61,Moderate
+838,5614,0.72,High Risk
+839,6104,0.42,Moderate
+840,1021,0.72,High Risk
+841,7213,0.06,Compliant
+842,9113,0.34,Compliant
+843,7706,1.0,High Risk
+844,3141,0.84,High Risk
+845,226,0.54,Moderate
+846,9029,0.79,High Risk
+847,425,0.05,Compliant
+848,100,0.74,High Risk
+849,5288,0.46,Moderate
+850,3995,0.67,Moderate
+851,1055,0.86,High Risk
+852,3354,0.81,High Risk
+853,8252,0.04,Compliant
+854,5657,0.57,Moderate
+855,2983,0.95,High Risk
+856,3210,0.61,Moderate
+857,915,0.31,Compliant
+858,5334,0.69,Moderate
+859,6687,0.74,High Risk
+860,1461,0.89,High Risk
+861,406,1.0,High Risk
+862,826,0.52,Moderate
+863,6340,0.02,Compliant
+864,8729,0.58,Moderate
+865,6485,0.7,Moderate
+866,1482,0.39,Compliant
+867,1403,0.62,Moderate
+868,6104,0.42,Moderate
+869,9572,0.55,Moderate
+870,2076,0.62,Moderate
+871,325,0.27,Compliant
+872,4903,0.78,High Risk
+873,8770,0.14,Compliant
+874,5051,0.39,Compliant
+875,8688,0.36,Compliant
+876,1192,0.74,High Risk
+877,5546,0.09,Compliant
+878,9978,0.17,Compliant
+879,2105,0.44,Moderate
+880,6170,0.66,Moderate
+881,9922,0.66,Moderate
+882,6652,0.74,High Risk
+883,8033,0.33,Compliant
+884,4699,0.67,Moderate
+885,7475,0.6,Moderate
+886,2624,0.22,Compliant
+887,8702,0.27,Compliant
+888,7014,0.33,Compliant
+889,561,0.18,Compliant
+890,5454,0.43,Moderate
+891,5278,0.48,Moderate
+892,655,0.06,Compliant
+893,287,0.42,Moderate
+894,3741,0.52,Moderate
+895,618,0.1,Compliant
+896,1840,0.23,Compliant
+897,3728,0.06,Compliant
+898,1861,0.65,Moderate
+899,814,0.08,Compliant
+900,6912,0.08,Compliant
+901,4438,0.84,High Risk
+902,8042,0.71,High Risk
+903,8294,0.45,Moderate
+904,4137,0.29,Compliant
+905,6712,0.27,Compliant
+906,4195,0.26,Compliant
+907,1843,0.13,Compliant
+908,5705,0.54,Moderate
+909,3518,0.25,Compliant
+910,1184,0.07,Compliant
+911,2085,0.3,Compliant
+912,8966,0.87,High Risk
+913,7599,0.17,Compliant
+914,6051,0.34,Compliant
+915,666,0.61,Moderate
+916,2292,0.8,High Risk
+917,7155,0.91,High Risk
+918,7317,0.73,High Risk
+919,2972,0.36,Compliant
+920,7980,0.31,Compliant
+921,616,0.79,High Risk
+922,7379,0.89,High Risk
+923,5489,0.97,High Risk
+924,6704,0.34,Compliant
+925,5036,1.0,High Risk
+926,9137,0.97,High Risk
+927,4635,0.77,High Risk
+928,8861,0.44,Moderate
+929,5842,0.91,High Risk
+930,6074,0.26,Compliant
+931,670,0.38,Compliant
+932,675,0.94,High Risk
+933,6187,0.39,Compliant
+934,9659,0.36,Compliant
+935,4601,0.86,High Risk
+936,7130,0.71,High Risk
+937,1422,0.12,Compliant
+938,696,0.27,Compliant
+939,4244,0.83,High Risk
+940,9242,0.21,Compliant
+941,4030,0.04,Compliant
+942,7316,0.86,High Risk
+943,7708,0.51,Moderate
+944,8710,0.12,Compliant
+945,9573,0.43,Moderate
+946,720,0.31,Compliant
+947,710,0.19,Compliant
+948,3405,0.98,High Risk
+949,1836,0.48,Moderate
+950,9442,0.49,Moderate
+951,129,0.61,Moderate
+952,5255,0.88,High Risk
+953,7151,0.68,Moderate
+954,9281,0.03,Compliant
+955,3664,0.92,High Risk
+956,5390,0.51,Moderate
+957,706,0.14,Compliant
+958,1494,0.11,Compliant
+959,1134,0.67,Moderate
+960,7495,0.11,Compliant
+961,1396,0.85,High Risk
+962,5060,0.38,Compliant
+963,5445,0.48,Moderate
+964,5786,0.88,High Risk
+965,650,0.74,High Risk
+966,9335,0.36,Compliant
+967,5633,0.15,Compliant
+968,3985,0.02,Compliant
+969,9767,0.47,Moderate
+970,5014,0.26,Compliant
+971,6909,0.59,Moderate
+972,2616,0.61,Moderate
+973,3506,0.93,High Risk
+974,2943,0.5,Moderate
+975,9277,0.62,Moderate
+976,4126,0.52,Moderate
+977,9585,0.29,Compliant
+978,227,0.0,Compliant
+979,2840,0.08,Compliant
+980,5660,0.54,Moderate
+981,8513,0.92,High Risk
+982,8008,0.37,Compliant
+983,352,0.63,Moderate
+984,8397,0.07,Compliant
+985,8939,0.32,Compliant
+986,6954,0.58,Moderate
+987,3550,0.85,High Risk
+988,5624,0.62,Moderate
+989,9682,0.02,Compliant
+990,4691,0.93,High Risk
+991,8799,0.96,High Risk
+992,9867,0.35,Compliant
+993,5236,0.2,Compliant
+994,1903,0.43,Moderate
+995,9562,0.97,High Risk
+996,8223,0.3,Compliant
+997,2696,0.16,Compliant
+998,6990,0.23,Compliant
+999,2889,0.84,High Risk
+1000,2571,0.3,Compliant
